@@ -1,6 +1,6 @@
 {
  "catalog_format_version": 1,
- "generated_at": "2026-11-23T23:33:38+00:00",
+ "generated_at": "2026-12-06T20:15:26+00:00",
  "faces": [
   {
    "package_format_version": 1,
@@ -705,6 +705,43 @@
    "package_sha256": "c1db9b550dde2dba65994703a30ac23aa440a8e1c5d7d0c050f908d6c8e1dd24",
    "package_bytes": 702576,
    "published_at": "2026-11-21T15:43:58+00:00"
+  },
+  {
+   "package_format_version": 1,
+   "package_id": "com.arctec.face.tan-gold-photoreal-146",
+   "package_version": "1.0.0",
+   "display_name": "Tan Marble Gold Photoreal",
+   "description": "Tan Marble Gold as a photoreal render for the 1.46-inch watch: real gold markers, hands and logo, and light that moves across the ring as you tilt. Needs watch firmware 0.15.0.",
+   "author": "Arctec",
+   "category": "analog",
+   "hardware_compatibility": [
+    "arctec-ws146"
+   ],
+   "display_compatibility": [
+    {
+     "width": 360,
+     "height": 360,
+     "shape": "round",
+     "color_depth": 16
+    }
+   ],
+   "minimum_firmware_version": "0.15.0",
+   "package_size": 702604,
+   "created_at": "2026-12-06T20:15:06+00:00",
+   "modified_at": "2026-12-06T20:15:06+00:00",
+   "signature": {
+    "scheme": "rsa3072-pss-sha256",
+    "key_id": "176482a58216e020",
+    "sha256": "893a72ccc9adb785758aae87ede8254364e274a7081bfaf82770ae92145b423a",
+    "value": "FVwO1VvbMQB0hUfnrq+7JCfF7OcZwgRna1XvMX3Ja7tjSyE84xvkCydYJ2mraD2c7P8SOtfcdmhlKajJqpC6OCh14uCvgnfZ7Fg/C+M/IgZTmM93TtbgLJaokWjYx/JsqQ4ZBOGXT7kdFXqTDwI1ye/Cw7B9BTFILhTPixFhulnYGSMf+sm4B04JFQStou0TwjvkWVv7i42FtaA1jwWroR/B/kan7+7JbxhrSz+uDrSFyp2DVZ7VkFySelG1pjj6MJhA/IxaOz7d0LDNlf8XRqXFpciX4AOfbaKFqPK7xzA+Sz6ChIp7J51YyzW9xfCQ9y245fzEJ7koPjc0ZFK65Yrj37qjPeha2U20k2JDt5pFN83FkTHdvG5vqffBR0MlqWcm3kAQq+/aKwpACsWfgzij+Pgp9lVfJ62lAuaJPpytemlIRjZh/5CgCWLQpR3OjvxRPQDzsyHEj5fcB3IjI8UBhl+jNX9cMnwFPfLu7lF9NmdzZwMgZ7mSV88CWout"
+   },
+   "publication_status": "published",
+   "preview_url": "faces/com.arctec.face.tan-gold-photoreal-146/1.0.0/preview.png",
+   "hero_dial_url": "faces/com.arctec.face.tan-gold-photoreal-146/1.0.0/hero-dial.png",
+   "package_url": "faces/com.arctec.face.tan-gold-photoreal-146/1.0.0/com.arctec.face.tan-gold-photoreal-146-1.0.0.awfp",
+   "package_sha256": "893a72ccc9adb785758aae87ede8254364e274a7081bfaf82770ae92145b423a",
+   "package_bytes": 702604,
+   "published_at": "2026-12-06T20:15:26+00:00"
   }
  ]
 }
