@@ -1,6 +1,6 @@
 {
  "releases_format_version": 1,
- "generated_at": "2026-12-06T02:40:28+00:00",
+ "generated_at": "2026-12-06T02:40:35+00:00",
  "releases": [
   {
    "hardware_id": "arctec-ws146",
@@ -53,6 +53,19 @@
    "signature_scheme": "esp-idf-sbv2-rsa3072",
    "key_id": "7728059607ffe8fa",
    "published_at": "2026-11-22T06:20:33+00:00"
+  },
+  {
+   "hardware_id": "arctec-ws146",
+   "version": "0.19.3",
+   "minimum_installed_version": "0.13.0",
+   "channel": "stable",
+   "release_notes": "Battery lasts much longer: the watch now sleeps when the screen is off. Fixes a Spotify crash, wrong charging and full-charge readings, and the clock resetting after a restart.",
+   "image_url": "firmware/arctec-ws146/0.19.3/arctic_watch-0.19.3.bin",
+   "image_bytes": 3346432,
+   "image_sha256": "3a203d91fa5612ad1fc27ed9d6877a4649074b2f4ce264a31ee5ba02f5e7f963",
+   "signature_scheme": "esp-idf-sbv2-rsa3072",
+   "key_id": "7728059607ffe8fa",
+   "published_at": "2026-12-06T02:40:35+00:00"
   },
   {
    "hardware_id": "arctec-ws185",
