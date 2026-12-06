@@ -1,6 +1,6 @@
 {
  "catalog_format_version": 1,
- "generated_at": "2026-12-06T20:15:26+00:00",
+ "generated_at": "2026-12-06T20:15:31+00:00",
  "faces": [
   {
    "package_format_version": 1,
@@ -371,6 +371,43 @@
    "package_sha256": "e741c207dbba26646eeef3c4910cd508c1a70e8d8ff92a7ce75b87ea911fa770",
    "package_bytes": 694676,
    "published_at": "2026-11-23T22:26:09+00:00"
+  },
+  {
+   "package_format_version": 1,
+   "package_id": "com.arctec.face.metal-light-146",
+   "package_version": "1.0.0",
+   "display_name": "Metal Light White",
+   "description": "Metal Light White as a photoreal render for the 1.46-inch watch: polished metal markers and hands, with light that moves across the dial as you tilt. Needs watch firmware 0.15.0.",
+   "author": "Arctec",
+   "category": "analog",
+   "hardware_compatibility": [
+    "arctec-ws146"
+   ],
+   "display_compatibility": [
+    {
+     "width": 360,
+     "height": 360,
+     "shape": "round",
+     "color_depth": 16
+    }
+   ],
+   "minimum_firmware_version": "0.15.0",
+   "package_size": 694816,
+   "created_at": "2026-12-06T20:15:18+00:00",
+   "modified_at": "2026-12-06T20:15:18+00:00",
+   "signature": {
+    "scheme": "rsa3072-pss-sha256",
+    "key_id": "176482a58216e020",
+    "sha256": "8528aea0014bd10fffcba3a47055e8f88a8fe787b2507c769cbc2269035eabe9",
+    "value": "jF2Znys+c9qniCXzM2bBu9yy4DKSRJiGy/2OlRvHEauXRC1/CiHgeYMNPaXhfv8KmjGFYbcWOxs+HOl6AsKFuDICUBvNPjYHyZ5OmCX6tpBUQPDKooTGW55jbyc/L89xEOeEKJaKGvN+51aDaFRf1+KFs4Avnl6IIMA0MYb6qu/2coe31PqBVYw4d33g2RZcQJIZFzBXdy9C3aCKVk71T467IpY/ozxHAiAP0cVgVZes5knZuiJsTC0MnZm68w43MrgkAkBb2m9A8gONEWTUBVFj1NV64ofpb7b1h7aw519Fh46OkYIPJWeXr6qSxejaVxyqK96Al8oyTehmVG/fQaiXhBqASFgqNXFUCyEGjrj0rmO+ZU6eZvLNmRBHTwtNP/tekoRoF2JcgmA0oP7JHVItDUiWPWYUH3xYKiiOWSU+Hcwcws70tezYUZi9eLxYEitTS7qIx35p0v1HOSXrdho6dbUg2GAErlzDypb90+EordY4WTw7kUcR81EXvPmt"
+   },
+   "publication_status": "published",
+   "preview_url": "faces/com.arctec.face.metal-light-146/1.0.0/preview.png",
+   "hero_dial_url": "faces/com.arctec.face.metal-light-146/1.0.0/hero-dial.png",
+   "package_url": "faces/com.arctec.face.metal-light-146/1.0.0/com.arctec.face.metal-light-146-1.0.0.awfp",
+   "package_sha256": "8528aea0014bd10fffcba3a47055e8f88a8fe787b2507c769cbc2269035eabe9",
+   "package_bytes": 694816,
+   "published_at": "2026-12-06T20:15:31+00:00"
   },
   {
    "package_format_version": 1,
