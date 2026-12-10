@@ -1,6 +1,6 @@
 {
  "catalog_format_version": 1,
- "generated_at": "2026-12-10T02:45:29+00:00",
+ "generated_at": "2026-12-10T02:45:32+00:00",
  "faces": [
   {
    "package_format_version": 1,
@@ -482,6 +482,43 @@
    "package_sha256": "8528aea0014bd10fffcba3a47055e8f88a8fe787b2507c769cbc2269035eabe9",
    "package_bytes": 694816,
    "published_at": "2026-12-06T20:15:31+00:00"
+  },
+  {
+   "package_format_version": 1,
+   "package_id": "com.arctec.face.metal-light-175",
+   "package_version": "1.0.0",
+   "display_name": "Metal Light White",
+   "description": "Metal Light White, rendered natively for the AMOLED 1.75-inch watch (466 px).",
+   "author": "Arctec",
+   "category": "analog",
+   "hardware_compatibility": [
+    "arctec-ws175"
+   ],
+   "display_compatibility": [
+    {
+     "width": 466,
+     "height": 466,
+     "shape": "round",
+     "color_depth": 16
+    }
+   ],
+   "minimum_firmware_version": "0.15.0",
+   "package_size": 974396,
+   "created_at": "2026-12-10T02:40:47+00:00",
+   "modified_at": "2026-12-10T02:40:47+00:00",
+   "signature": {
+    "scheme": "rsa3072-pss-sha256",
+    "key_id": "176482a58216e020",
+    "sha256": "cdbe83f2cbbcfea3dbdb71982a80a43e8625b8c4e5b2535bec55e7e1fba16d71",
+    "value": "JUt0TH/nIHLRR8HJqs3RZK2RGP+1meZQ0S9johRZEptGxmsJ9n0OOak6yhx/F6/6DVUm68Wrcco4aGG8bwrsqy9HkWnKbiJlfAAWkhMF0Yq5n8eG+ZIqzRgnmUOYr01Csr5f3zEpoSfs4OCGmShvH/SUP1ssVWJrY9Bie+j4Cw3CdR9lAchys+iEJCbSP1NyUy8ifjVoDOmTAjiyWtmU1c2g9zBCTKzUsZ7yayyiy47U7HSkYh6Lp27u7AmSP5LewkdKjcOGaNGbJxAIr42ZdjP9aAXc3V+3swE/uPF6uhuZvo09HTCyY7JTHyZA2DesAfC+A0pgf+X1Nah5HMmKaHou3daa5gb4MyaoGrZOewl/BlhQNl3GxEhNugkKS3H+my+lwO/RxnfrfbqlvppH71wqfnpT+nQXHesS302zq7pduNGeEF1FEsr8qIapq/WO0uwEBkbQmJRFh7Qcvo7fK03cR8+a9Mlj4P72ZvFKYMcLVJDSroFyYQERfhLT+hJl"
+   },
+   "publication_status": "published",
+   "preview_url": "faces/com.arctec.face.metal-light-175/1.0.0/preview.png",
+   "hero_dial_url": "faces/com.arctec.face.metal-light-175/1.0.0/hero-dial.png",
+   "package_url": "faces/com.arctec.face.metal-light-175/1.0.0/com.arctec.face.metal-light-175-1.0.0.awfp",
+   "package_sha256": "cdbe83f2cbbcfea3dbdb71982a80a43e8625b8c4e5b2535bec55e7e1fba16d71",
+   "package_bytes": 974396,
+   "published_at": "2026-12-10T02:45:32+00:00"
   },
   {
    "package_format_version": 1,
