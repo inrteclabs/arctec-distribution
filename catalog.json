@@ -1,6 +1,6 @@
 {
  "catalog_format_version": 1,
- "generated_at": "2026-12-10T01:05:32+00:00",
+ "generated_at": "2026-12-10T01:05:35+00:00",
  "faces": [
   {
    "package_format_version": 1,
@@ -38,6 +38,43 @@
    "package_sha256": "93bd77a089353bfa14abb79783d3abd8d48f5be33ef0d23af5e47153c426c297",
    "package_bytes": 829188,
    "published_at": "2026-12-10T01:05:32+00:00"
+  },
+  {
+   "package_format_version": 1,
+   "package_id": "com.arctec.face.arctec-date-flush",
+   "package_version": "1.0.0",
+   "display_name": "Arctec Date (no wall)",
+   "description": "Interpreted with rules; prompt 2026-11-11.1",
+   "author": "Arctec",
+   "category": "analog",
+   "hardware_compatibility": [
+    "arctec-ws185"
+   ],
+   "display_compatibility": [
+    {
+     "width": 360,
+     "height": 360,
+     "shape": "round",
+     "color_depth": 16
+    }
+   ],
+   "minimum_firmware_version": "0.16.0",
+   "package_size": 816508,
+   "created_at": "2026-12-10T01:00:07+00:00",
+   "modified_at": "2026-12-10T01:05:18+00:00",
+   "signature": {
+    "scheme": "rsa3072-pss-sha256",
+    "key_id": "176482a58216e020",
+    "sha256": "6501f297556e430227168986959c2cb32d2f9c880481f8b990eca97bea080e7e",
+    "value": "D3+7FR5YKchWUQQsW9NAztghSTUJ1b4j9xH8XI8lZNdcjSGm3WjzsftPdxiQ8w/LbLlPYFtLbpu8o+B+VVaQIMeEpb/rFTgJgx+av/57aenelNABp0m5FZUSVYbBAjbJd3EQykDvgb61WR1C29wA3wu8MhTKjrrbj2OJk8PilGaPoeyLe9OxYrPufSXHzBM/EpFf7n43ErXxHkssx7imMycd6IU6DShMPRahjfBbzJeJmKUheF8hHGk84EtDmZws0ECOJ2YNWKAtxCi6UsZE5ywU3RtaMeBHtlsrcKfys2ymY9e/FkbQ0QFPxvlAdhsJn52W85+TFDJfyvvJbEKukIbg7voDuo3qdtINy+8Oyk3S6nDRG7kjb1iEsxmDC8spnGvGIy2RcqBUoAAhVkQE4vtddMYpliNGiYPunt4AqDsmRgDoOmaiETCvUN+t9MQSzz2AnGxbf6Vb6aEAN3U9YGskArK/JMZYk8fllyLWmMm30ejkqtlAfJyYMkqBxpzl"
+   },
+   "publication_status": "published",
+   "preview_url": "faces/com.arctec.face.arctec-date-flush/1.0.0/preview.png",
+   "hero_dial_url": "faces/com.arctec.face.arctec-date-flush/1.0.0/hero-dial.png",
+   "package_url": "faces/com.arctec.face.arctec-date-flush/1.0.0/com.arctec.face.arctec-date-flush-1.0.0.awfp",
+   "package_sha256": "6501f297556e430227168986959c2cb32d2f9c880481f8b990eca97bea080e7e",
+   "package_bytes": 816508,
+   "published_at": "2026-12-10T01:05:35+00:00"
   },
   {
    "package_format_version": 1,
