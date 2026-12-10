@@ -1,6 +1,6 @@
 {
  "releases_format_version": 1,
- "generated_at": "2026-12-06T02:40:35+00:00",
+ "generated_at": "2026-12-10T06:07:21+00:00",
  "releases": [
   {
    "hardware_id": "arctec-ws146",
@@ -118,6 +118,19 @@
    "signature_scheme": "esp-idf-sbv2-rsa3072",
    "key_id": "7728059607ffe8fa",
    "published_at": "2026-12-06T02:40:28+00:00"
+  },
+  {
+   "hardware_id": "arctec-ws206",
+   "version": "0.20.0",
+   "minimum_installed_version": "0.0.0",
+   "channel": "stable",
+   "release_notes": "Full-screen rectangular display: the whole 410 x 502 screen is used, watch faces fill the rectangle, and the face picker shows rectangular previews.",
+   "image_url": "firmware/arctec-ws206/0.20.0/arctic_watch-0.20.0.bin",
+   "image_bytes": 3346432,
+   "image_sha256": "a0da2ffed179e4c580530298b5667fa8685363d4a7c5af421dac6c87f44075c2",
+   "signature_scheme": "esp-idf-sbv2-rsa3072",
+   "key_id": "7728059607ffe8fa",
+   "published_at": "2026-12-10T06:07:21+00:00"
   }
  ]
 }
