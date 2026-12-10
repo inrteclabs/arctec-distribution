@@ -1,6 +1,6 @@
 {
  "catalog_format_version": 1,
- "generated_at": "2026-12-10T02:45:32+00:00",
+ "generated_at": "2026-12-10T02:45:35+00:00",
  "faces": [
   {
    "package_format_version": 1,
@@ -371,6 +371,43 @@
    "package_sha256": "1e5055a890fe3fe11a1b98e8b8df9a865ba0264b40f3cc894a9d4d8606ae40ff",
    "package_bytes": 727516,
    "published_at": "2026-11-22T18:18:56+00:00"
+  },
+  {
+   "package_format_version": 1,
+   "package_id": "com.arctec.face.metal-dark-175",
+   "package_version": "1.0.0",
+   "display_name": "Metal Dark White",
+   "description": "Metal Dark White, rendered natively for the AMOLED 1.75-inch watch (466 px).",
+   "author": "Arctec",
+   "category": "analog",
+   "hardware_compatibility": [
+    "arctec-ws175"
+   ],
+   "display_compatibility": [
+    {
+     "width": 466,
+     "height": 466,
+     "shape": "round",
+     "color_depth": 16
+    }
+   ],
+   "minimum_firmware_version": "0.15.0",
+   "package_size": 930872,
+   "created_at": "2026-12-10T02:40:53+00:00",
+   "modified_at": "2026-12-10T02:40:53+00:00",
+   "signature": {
+    "scheme": "rsa3072-pss-sha256",
+    "key_id": "176482a58216e020",
+    "sha256": "03b6e2464242c556ed6f20eb20ecd1cff5398c99ca871c0111e8d26d398ae3f8",
+    "value": "a5jXfvxTHjI0v3QQQLPNMLRkLApHMDtcpmSazYk45bNfpwYFpJElh16eUogEMu+MvsWizFasdbZyhvAmgQMc4PwhhkOVhxWtTzZi/IZwcynkYTzTkQoWVV6539vd73jC+QoItdc//g7qscHlwgjxkSY8GvGmSn1tNQAznSnujBOo/Y7S+LzEvW+6vgUfPMk6z6yI8buhEbfhl5swbRtyjR9YhpUo8qY2BHb90eMuwsUYVqHLeLzPIaTx0vIVESfCbdFxs7sZV59323qCVYGU/I5i/T1ebaUIZD37K4fx11tpUNP09RVY3W0YAaCr+edCA91or+d8Aa3TShUWFiw7A6GSV5HNCWwnnrwIEOpgmxja6E8r6sbC2iyfZRNySQ0ALQ930BCfjvmiY7gJp7UAc07Fu7p05KMrlWXIZ6EVRcz0cAEcmcpqqFdaFGnajYJ+yskiePULn6YHUdOtBpt7BIlk3LHYMBVZJLfMORqtjsQisd0DOw2/ljtM+4tbV2o0"
+   },
+   "publication_status": "published",
+   "preview_url": "faces/com.arctec.face.metal-dark-175/1.0.0/preview.png",
+   "hero_dial_url": "faces/com.arctec.face.metal-dark-175/1.0.0/hero-dial.png",
+   "package_url": "faces/com.arctec.face.metal-dark-175/1.0.0/com.arctec.face.metal-dark-175-1.0.0.awfp",
+   "package_sha256": "03b6e2464242c556ed6f20eb20ecd1cff5398c99ca871c0111e8d26d398ae3f8",
+   "package_bytes": 930872,
+   "published_at": "2026-12-10T02:45:35+00:00"
   },
   {
    "package_format_version": 1,
