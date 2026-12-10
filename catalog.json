@@ -1,6 +1,6 @@
 {
  "catalog_format_version": 1,
- "generated_at": "2026-12-10T01:05:35+00:00",
+ "generated_at": "2026-12-10T01:05:45+00:00",
  "faces": [
   {
    "package_format_version": 1,
@@ -735,7 +735,7 @@
     "sha256": "56f85817596971d97f8db30fde983bd6d8741cb821f4919fde384bda36c03ec9",
     "value": "chvTPsbgypRv8mpfyhbRT9hHf9dT7hu8p8A9PYqQLwSvaLEqSUa9bvhAmlLMGQ7RTe+QoW8J4LPerwlZ4YsDn0tAolVKRIWvl2fSC5DWxFWwRuZ+dFw7l3wbpw/DOYCvyTjLphUUsTBXq9ctIOgFqHTFbgYja2kZPEgtDx6WumZ4zmG4snUCUEvidW59ANJhtawBaQaeOxI8jjHnsrZwVCJi1QX+rbTzgRoGyhTAmx0MJk6D7QrbiB/A4EEcMr+NAFkQuXq8gw/86Wu6F/ybb9dvInf5SH2Y24gpZ3u5dLTxDHA7fd8ytHkt3Q1n8Um8xCFcTT6rtkukDFQTXM1VK7QNtU0lKgL1uq2HeMfnUsdHKm6iusc2CdfFwlFe6vfl2OSKuMuiCp/3J/TWRMJRuwSMbTFSYTVWujwZnRISDougIll42hMAAEKIJnA9ihB8vvWxRcSR7cWLYf78OlK00VIyo0yVsAFcX5KKbLf6c55JmbKAaMlYSILWcMmgnoKw"
    },
-   "publication_status": "published",
+   "publication_status": "discontinued",
    "preview_url": "faces/com.arctec.face.rolex/1.0.0/preview.png",
    "hero_dial_url": "faces/com.arctec.face.rolex/1.0.0/hero-dial.png",
    "package_url": "faces/com.arctec.face.rolex/1.0.0/com.arctec.face.rolex-1.0.0.awfp",
