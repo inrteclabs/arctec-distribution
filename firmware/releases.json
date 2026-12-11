@@ -1,6 +1,6 @@
 {
  "releases_format_version": 1,
- "generated_at": "2026-12-10T13:41:45+00:00",
+ "generated_at": "2026-12-11T23:55:02+00:00",
  "releases": [
   {
    "hardware_id": "arctec-ws146",
@@ -144,6 +144,19 @@
    "signature_scheme": "esp-idf-sbv2-rsa3072",
    "key_id": "7728059607ffe8fa",
    "published_at": "2026-12-10T13:41:45+00:00"
+  },
+  {
+   "hardware_id": "arctec-ws206",
+   "version": "0.20.2",
+   "minimum_installed_version": "0.0.0",
+   "channel": "stable",
+   "release_notes": "The battery level now comes from the power chip's own fuel gauge, for a steadier, more accurate reading.",
+   "image_url": "firmware/arctec-ws206/0.20.2/arctic_watch-0.20.2.bin",
+   "image_bytes": 3346432,
+   "image_sha256": "dba4d9ef4676f4bba9bc3fd60906ca45709a1d6e27d2598123c93e993c35c245",
+   "signature_scheme": "esp-idf-sbv2-rsa3072",
+   "key_id": "7728059607ffe8fa",
+   "published_at": "2026-12-11T23:55:02+00:00"
   }
  ]
 }
