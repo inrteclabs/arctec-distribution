@@ -1,6 +1,6 @@
 {
  "releases_format_version": 1,
- "generated_at": "2026-12-11T23:55:02+00:00",
+ "generated_at": "2026-12-12T22:08:14+00:00",
  "releases": [
   {
    "hardware_id": "arctec-ws146",
@@ -157,6 +157,19 @@
    "signature_scheme": "esp-idf-sbv2-rsa3072",
    "key_id": "7728059607ffe8fa",
    "published_at": "2026-12-11T23:55:02+00:00"
+  },
+  {
+   "hardware_id": "arctec-ws206",
+   "version": "0.20.3",
+   "minimum_installed_version": "0.0.0",
+   "channel": "stable",
+   "release_notes": "Battery saving: the speaker and microphone stay off, weather updates when you open Weather, the clock syncs from your iPhone twice a day, and the watch checks in with the phone less often while idle.",
+   "image_url": "firmware/arctec-ws206/0.20.3/arctic_watch-0.20.3.bin",
+   "image_bytes": 3346432,
+   "image_sha256": "ba19c6176bffee3751098a028ede811d10a2355a0dd76d4382c942a7203405e3",
+   "signature_scheme": "esp-idf-sbv2-rsa3072",
+   "key_id": "7728059607ffe8fa",
+   "published_at": "2026-12-12T22:08:14+00:00"
   }
  ]
 }
