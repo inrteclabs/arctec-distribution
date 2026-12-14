@@ -1,6 +1,6 @@
 {
  "releases_format_version": 1,
- "generated_at": "2026-12-14T01:38:00+00:00",
+ "generated_at": "2026-12-14T03:38:24+00:00",
  "releases": [
   {
    "hardware_id": "arctec-ws146",
@@ -79,6 +79,19 @@
    "signature_scheme": "esp-idf-sbv2-rsa3072",
    "key_id": "7728059607ffe8fa",
    "published_at": "2026-12-14T01:38:00+00:00"
+  },
+  {
+   "hardware_id": "arctec-ws175",
+   "version": "0.20.5",
+   "minimum_installed_version": "0.0.0",
+   "channel": "stable",
+   "release_notes": "Speaker and microphone: Voice Memos, Translate, spoken directions, volume and alarm sound. Fixes Wi-Fi network names with lookalike letters. Full-screen Pearl Gold face. Swipe right on the watch face to open apps.",
+   "image_url": "firmware/arctec-ws175/0.20.5/arctic_watch-0.20.5.bin",
+   "image_bytes": 3608576,
+   "image_sha256": "aa8b1c3698438e5ca8bbc367b3b9412668290b6b91ce6557d926e6fb1bc8b263",
+   "signature_scheme": "esp-idf-sbv2-rsa3072",
+   "key_id": "7728059607ffe8fa",
+   "published_at": "2026-12-14T03:38:24+00:00"
   },
   {
    "hardware_id": "arctec-ws185",
