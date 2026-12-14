@@ -1,6 +1,6 @@
 {
  "releases_format_version": 1,
- "generated_at": "2026-12-14T03:38:24+00:00",
+ "generated_at": "2026-12-14T03:38:28+00:00",
  "releases": [
   {
    "hardware_id": "arctec-ws146",
@@ -196,6 +196,19 @@
    "signature_scheme": "esp-idf-sbv2-rsa3072",
    "key_id": "7728059607ffe8fa",
    "published_at": "2026-12-12T22:08:14+00:00"
+  },
+  {
+   "hardware_id": "arctec-ws206",
+   "version": "0.20.5",
+   "minimum_installed_version": "0.0.0",
+   "channel": "stable",
+   "release_notes": "Music, Workouts and update progress rings follow the screen edge. Hold BOOT 2 s to reconnect to your iPhone. Swipe right on the watch face to open apps. More free memory.",
+   "image_url": "firmware/arctec-ws206/0.20.5/arctic_watch-0.20.5.bin",
+   "image_bytes": 3411968,
+   "image_sha256": "a366bc52af6a9a8b780d076b1dcc91cb3ae568bd0f576fdaaaf5c14d928cdb1c",
+   "signature_scheme": "esp-idf-sbv2-rsa3072",
+   "key_id": "7728059607ffe8fa",
+   "published_at": "2026-12-14T03:38:28+00:00"
   }
  ]
 }
