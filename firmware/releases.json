@@ -1,6 +1,6 @@
 {
  "releases_format_version": 1,
- "generated_at": "2026-12-12T22:08:14+00:00",
+ "generated_at": "2026-12-14T01:38:00+00:00",
  "releases": [
   {
    "hardware_id": "arctec-ws146",
@@ -66,6 +66,19 @@
    "signature_scheme": "esp-idf-sbv2-rsa3072",
    "key_id": "7728059607ffe8fa",
    "published_at": "2026-12-06T02:40:35+00:00"
+  },
+  {
+   "hardware_id": "arctec-ws175",
+   "version": "0.20.4",
+   "minimum_installed_version": "0.0.0",
+   "channel": "stable",
+   "release_notes": "Native 466 px screens. Fixes the screen freezing and installed faces' missing hands. Adds Alarms and Stopwatch, and sets the time from the iPhone.",
+   "image_url": "firmware/arctec-ws175/0.20.4/arctic_watch-0.20.4.bin",
+   "image_bytes": 3346432,
+   "image_sha256": "f5bf255df5f78f5b4d7de9d422c47a2a62ed88dcd03052bc4518c3a9462d4bc0",
+   "signature_scheme": "esp-idf-sbv2-rsa3072",
+   "key_id": "7728059607ffe8fa",
+   "published_at": "2026-12-14T01:38:00+00:00"
   },
   {
    "hardware_id": "arctec-ws185",
