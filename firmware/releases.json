@@ -1,6 +1,6 @@
 {
  "releases_format_version": 1,
- "generated_at": "2026-12-14T03:38:28+00:00",
+ "generated_at": "2026-12-25T17:18:43+00:00",
  "releases": [
   {
    "hardware_id": "arctec-ws146",
@@ -209,6 +209,19 @@
    "signature_scheme": "esp-idf-sbv2-rsa3072",
    "key_id": "7728059607ffe8fa",
    "published_at": "2026-12-14T03:38:28+00:00"
+  },
+  {
+   "hardware_id": "arctec-ws206",
+   "version": "0.20.6",
+   "minimum_installed_version": "0.0.0",
+   "channel": "stable",
+   "release_notes": "New Solid Gold watch face: all-metal gold that fills the whole screen. Long-press the face; it's right after Arctic.",
+   "image_url": "firmware/arctec-ws206/0.20.6/arctic_watch-0.20.6.bin",
+   "image_bytes": 3411968,
+   "image_sha256": "ae73d716b17cd99d75387479f33432970ad8ec62c8d4e849a7ce65734eb51a32",
+   "signature_scheme": "esp-idf-sbv2-rsa3072",
+   "key_id": "7728059607ffe8fa",
+   "published_at": "2026-12-25T17:18:43+00:00"
   }
  ]
 }
