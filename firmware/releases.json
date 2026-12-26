@@ -1,6 +1,6 @@
 {
  "releases_format_version": 1,
- "generated_at": "2026-12-26T02:51:57+00:00",
+ "generated_at": "2026-12-26T02:52:00+00:00",
  "releases": [
   {
    "hardware_id": "arctec-ws146",
@@ -105,6 +105,19 @@
    "signature_scheme": "esp-idf-sbv2-rsa3072",
    "key_id": "7728059607ffe8fa",
    "published_at": "2026-12-14T03:38:24+00:00"
+  },
+  {
+   "hardware_id": "arctec-ws175",
+   "version": "0.21.0",
+   "minimum_installed_version": "0.0.0",
+   "channel": "stable",
+   "release_notes": "New watch faces: Solid Gold (now the default) and Solid Brown, all-metal, plus Dual Time in light and dark brown. Tachymetre, Automatic and Chronograph redesigned. Older faces retired: a watch on one moves to Solid Gold.",
+   "image_url": "firmware/arctec-ws175/0.21.0/arctic_watch-0.21.0.bin",
+   "image_bytes": 3608576,
+   "image_sha256": "6fa2a289743b624cef8eb88f4d9b9e00fee5978eb089bd1dbd0ee87b2197db16",
+   "signature_scheme": "esp-idf-sbv2-rsa3072",
+   "key_id": "7728059607ffe8fa",
+   "published_at": "2026-12-26T02:52:00+00:00"
   },
   {
    "hardware_id": "arctec-ws185",
