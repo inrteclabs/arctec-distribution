@@ -1,6 +1,6 @@
 {
  "releases_format_version": 1,
- "generated_at": "2026-12-26T02:52:08+00:00",
+ "generated_at": "2026-12-26T03:03:34+00:00",
  "releases": [
   {
    "hardware_id": "arctec-ws143",
@@ -287,6 +287,19 @@
    "signature_scheme": "esp-idf-sbv2-rsa3072",
    "key_id": "7728059607ffe8fa",
    "published_at": "2026-12-26T02:52:04+00:00"
+  },
+  {
+   "hardware_id": "arctec-ws206",
+   "version": "0.22.0",
+   "minimum_installed_version": "0.0.0",
+   "channel": "stable",
+   "release_notes": "New watch faces: Solid Gold (now the default) and Solid Brown, all-metal, plus Dual Time in light and dark brown. Tachymetre, Automatic and Chronograph redesigned. Older faces retired: a watch on one moves to Solid Gold.",
+   "image_url": "firmware/arctec-ws206/0.22.0/arctic_watch-0.22.0.bin",
+   "image_bytes": 3411968,
+   "image_sha256": "088e53086b0c18a7a1207fd98c046cea5fbe149b8788ab7685f3acb26aa00a7d",
+   "signature_scheme": "esp-idf-sbv2-rsa3072",
+   "key_id": "7728059607ffe8fa",
+   "published_at": "2026-12-26T03:03:34+00:00"
   }
  ]
 }
