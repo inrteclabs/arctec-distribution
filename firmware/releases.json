@@ -1,6 +1,6 @@
 {
  "releases_format_version": 1,
- "generated_at": "2026-12-26T03:03:34+00:00",
+ "generated_at": "2026-12-26T03:34:23+00:00",
  "releases": [
   {
    "hardware_id": "arctec-ws143",
@@ -300,6 +300,19 @@
    "signature_scheme": "esp-idf-sbv2-rsa3072",
    "key_id": "7728059607ffe8fa",
    "published_at": "2026-12-26T03:03:34+00:00"
+  },
+  {
+   "hardware_id": "arctec-ws206",
+   "version": "0.22.1",
+   "minimum_installed_version": "0.0.0",
+   "channel": "stable",
+   "release_notes": "Fixes lines left on the screen while the second hand moves. Includes the new faces: Solid Gold (default), Solid Brown, Dual Time light and dark; Tachymetre, Automatic and Chronograph redesigned.",
+   "image_url": "firmware/arctec-ws206/0.22.1/arctic_watch-0.22.1.bin",
+   "image_bytes": 3411968,
+   "image_sha256": "21d15bc6e7cbe01a7d0b8bbb9c2d0991e9a16e7def2f65d9859f54280f8ba9d6",
+   "signature_scheme": "esp-idf-sbv2-rsa3072",
+   "key_id": "7728059607ffe8fa",
+   "published_at": "2026-12-26T03:34:23+00:00"
   }
  ]
 }
